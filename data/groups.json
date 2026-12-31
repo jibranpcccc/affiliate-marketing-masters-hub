@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/smallbusiness Online Strategy",
+    "platform": "Reddit",
+    "category": "Business Scaling",
+    "memberCount": "2,400,000+ members",
+    "description": "Structuring affiliate operations into formal business entities, tax deductions, and international merchant banking.",
+    "joinUrl": "https://www.reddit.com/r/smallbusiness/",
+    "tags": [
+      "smallbusiness",
+      "entities",
+      "taxes",
+      "reddit"
+    ],
+    "id": "affiliate-marketing-masters-hub-reddit-26",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-31"
+  },
+  {
     "title": "Performance Marketing Wire Telegram",
     "platform": "Telegram",
     "category": "Industry Intel",
@@ -15,7 +34,7 @@
     "id": "affiliate-marketing-masters-hub-telegram-25",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-29"
   },
   {
@@ -1347,24 +1366,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/smallbusiness Online Strategy",
-    "platform": "Reddit",
-    "category": "Business Scaling",
-    "memberCount": "2,400,000+ members",
-    "description": "Structuring affiliate operations into formal business entities, tax deductions, and international merchant banking.",
-    "joinUrl": "https://www.reddit.com/r/smallbusiness/",
-    "tags": [
-      "smallbusiness",
-      "entities",
-      "taxes",
-      "reddit"
-    ],
-    "id": "affiliate-marketing-masters-hub-reddit-26",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/startups Growth & Distribution",

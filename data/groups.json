@@ -1,5 +1,24 @@
 [
   {
+    "title": "r/startups Growth & Distribution",
+    "platform": "Reddit",
+    "category": "Customer Acquisition",
+    "memberCount": "1,850,000+ members",
+    "description": "Using affiliate and partner distribution channels to scale startup customer acquisition at zero upfront CAC.",
+    "joinUrl": "https://www.reddit.com/r/startups/",
+    "tags": [
+      "startups",
+      "cac",
+      "distribution",
+      "partners"
+    ],
+    "id": "affiliate-marketing-masters-hub-reddit-27",
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "title": "r/smallbusiness Online Strategy",
     "platform": "Reddit",
     "category": "Business Scaling",
@@ -15,7 +34,7 @@
     "id": "affiliate-marketing-masters-hub-reddit-26",
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -1366,24 +1385,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/startups Growth & Distribution",
-    "platform": "Reddit",
-    "category": "Customer Acquisition",
-    "memberCount": "1,850,000+ members",
-    "description": "Using affiliate and partner distribution channels to scale startup customer acquisition at zero upfront CAC.",
-    "joinUrl": "https://www.reddit.com/r/startups/",
-    "tags": [
-      "startups",
-      "cac",
-      "distribution",
-      "partners"
-    ],
-    "id": "affiliate-marketing-masters-hub-reddit-27",
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "title": "r/ClickBank Product Marketing",
